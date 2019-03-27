@@ -5,11 +5,11 @@
 # Notepad++ Setup
 1. Install the NppFtp plugin to notepad++ (notepad++ does not have a built in plugin manager so you will probably need to download nppftp and drag those files into the plugin folder to get it to work)
 
-2. create a profile with these settings ![https://imgur.com/a/maS1oYg](https://imgur.com/a/maS1oYg) 
+2. create a profile with these settings [screenshot](https://imgur.com/a/maS1oYg) 
 
 3. Use putty gen in WinSCP (like you did before) only this time, go to the conversions tab and click "Export OpenSSH key"
 
-4. Change your settings under your authentication tab to this ![https://imgur.com/a/QlU46sy](https://imgur.com/UTKP8Wy)
+4. Change your settings under your authentication tab to this [screenshot](https://imgur.com/UTKP8Wy)
 
 5. use the OpenSSH key instead of the .pkk for Notepad++!
 
